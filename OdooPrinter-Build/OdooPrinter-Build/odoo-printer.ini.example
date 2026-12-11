@@ -1,0 +1,20 @@
+; OdooPrinter - Konfiguration
+; Als "odoo-printer.ini" speichern, entweder
+;   - direkt neben OdooPrinter.exe, oder
+;   - unter C:\ProgramData\OdooPrinter\odoo-printer.ini (empfohlen bei Verteilung per AD)
+; Nach Aenderungen OdooPrinter neu starten (Tray-Symbol > Beenden, dann neu starten).
+
+[odoo]
+; Basis-URL der Odoo-Instanz, ohne /odoo oder /web am Ende
+url = https://oca-report-print-send-19-0-cca07463cfba.runboat.odoo-community.org
+; Datenbankname
+db = b418b548b-e398-4d70-9664-ca421d565698
+; Odoo-Benutzer (am besten ein eigener Benutzer mit minimalen Rechten)
+user = gs
+password =
+; Bus-Kanal, auf dem dieser Client auf Druckauftraege wartet
+channel = Standard
+; SSL-Zertifikat pruefen (nur fuer Testsysteme auf false setzen)
+ssl_verify = false
+; Sekunden ohne Aktivitaet bis zum Keepalive-Ping
+ping_interval = 30
